@@ -1,0 +1,10 @@
+ <a href="viewadmin.php">viewadmin </a></li>
+<a href="viewcustomers.php">viewcustomers </a></li>
+<a href="viewservers.php">viewservers </a></li>
+ <a href="viewaccounts.php">viewaccounts </a></li>
+ <a href="viewchefs.php">viewchefs </a></li>
+ <a href="createaccounts.php">Createaccounts Data </a></li>
+ <a href="createadmin.php">Createadmin Data</a></li>
+ <a href="createservers.php">createservers Data </a></li>
+ <a href="createchefs.php">Createchefs Data </a></li>
+ <a href="createcustomers.php">Createcustomers Data</a></li>
